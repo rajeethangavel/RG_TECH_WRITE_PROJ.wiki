@@ -38,6 +38,13 @@ Creating Mail link:
 
 [raj.raji@gmail.com](mailto:raj.raji@gmail.com)
 
+Creating link to a youtube video:
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=PSNXoAs2FtQ">
+         <img src="https://img.youtube.com/vi/PSNXoAs2FtQ/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 
 
