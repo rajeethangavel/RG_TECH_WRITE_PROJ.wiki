@@ -21,6 +21,7 @@ Creating Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+[Childhoodmemory-3.jpg](https://github.com/rajeethangavel/RG_TECH_WRITE_PROJ/blob/main/Childhoodmemory-3.jpg)
 
 
 ##### Heading 4
