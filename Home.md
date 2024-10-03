@@ -1,18 +1,18 @@
-Welcome to the RG_TECH_WRITE_PROJ wiki!
+# Welcome to my wiki page!
 
-Create a Table Of Content(TOC) in Wiki:
+## This is my first try using Wiki to create interesting pages
 
-# Table of Contents
-1. [My topic title](#Heading-1)
-2. [My topic subtitle](#Heading-2)
+Creating a Table Of Content(TOC):
+
+## Table of Contents
+1. [My topic title](#my-1st-heading)
+2. [My topic subtitle](#creating-tables-in-the-wiki)
 
 Creating headings:
-# Heading 1
+## My 1st Heading
+Not so bad I guess !
 
-Hello,
-
-## Heading 2
-Creating Tables in the wiki:
+### Creating Tables in the wiki:
 
 | col1 | col2| col3 |
 --- | --- | ---
@@ -26,15 +26,11 @@ Creating Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-### Heading 3
-
-Adding picture to Wiki:
+### Adding picture to Wiki:
 
 [Childhoodmemory-3.jpg](https://github.com/rajeethangavel/RG_TECH_WRITE_PROJ/blob/main/Childhoodmemory-3.jpg)
 
-##### Heading 4
-
-Creating Mail link:
+#### Creating Mail link:
 
 [raj.raji@gmail.com](mailto:raj.raji@gmail.com)
 
