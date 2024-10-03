@@ -27,7 +27,7 @@ Creating Tables in the wiki:
 ##### Heading 4
 Creating Mail link:
 
-[raj.stanchev@jpdocu.com](mailto:raj.stanchev@jpdocu.com)
+[raj.raji@gmail.com](mailto:raj.raji@gmail.com)
 
 * 1. 1. 1. 
 1. 
